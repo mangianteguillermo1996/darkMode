@@ -1,0 +1,93 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.navbar-light {
+    background-color: #e8e8e8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    color: #000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+
+.navbar-dark {
+    background-color: #343a40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo-dark {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo-light {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;      /* ancho del switch */
+  height: 24px;     /* alto del switch */
+}
+
+/* Oculta el checkbox nativo */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Pista del switch */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;                 /* top/right/bottom/left: 0 */
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 34px;
+}
+
+/* La “perilla” */
+.slider:before {
+  content: "";
+  position: absolute;
+  height: 16px;
+  width: 16px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #fff;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+/* Estado checked: cambia color y mueve la perilla */
+.switch input:checked + .slider {
+  background-color: #2196F3;
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(20px); /* 44 - (16 + 4 + 4) = 20 */
+}
